@@ -84,7 +84,7 @@ export default function PrivacyPolicyPage() {
             If you have questions about this Privacy Policy, contact us:
             <ul className="mt-2 list-none space-y-1 pl-0">
               <li><strong>Email:</strong> customercare@mercurycomputerslimited.com</li>
-              <li><strong>Phone:</strong> 0414 256 136 / 0707 749 506</li>
+              <li><strong>Phone:</strong> 0414 256 136 / 0704 823 800</li>
               <li><strong>Address:</strong> Plot 91, Kamwokya, Kira Road, Kampala, Uganda</li>
             </ul>
           </Section>

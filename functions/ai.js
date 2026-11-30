@@ -187,7 +187,7 @@ const DEFAULT_FAQ = [
   { q: "Where are you located?", a: "Plot 91, Kira Road, Kamwokya, Kampala, Uganda (near Rubis Petrol Station)." },
   { q: "What is your return policy?", a: "Items can be returned within the period stated in our Sales, Refunds & Returns Policy, provided they are in original condition." },
   { q: "Are your products genuine?", a: "Yes, all our products are official and brand new with manufacturer warranty." },
-  { q: "How can I contact you?", a: "Call 0414 256 136 / 0707 749 506 or email customercare@mercurycomputerslimited.com." },
+  { q: "How can I contact you?", a: "Call 0414 256 136 / 0704 823 800 or email customercare@mercurycomputerslimited.com." },
   { q: "What payment methods do you accept?", a: "We accept mobile money, bank transfers, and cash on delivery within Kampala." },
 ];
 
