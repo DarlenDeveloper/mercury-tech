@@ -254,7 +254,7 @@ export default async function StarlinkUgandaPage() {
             <div className="text-sm leading-7 text-muted">
               <p>You can buy the Starlink Mini kit from <strong className="font-semibold text-ink">Mercury Computers Limited</strong>. Starlink lists Mercury as an authorized retailer in Uganda. Order the kit online or check availability at our store at <strong className="font-semibold text-ink">Plot 91, Kira Road, Kamwokya, Kampala</strong>.</p>
               <p className="mt-3">The kit price above comes from our current product listing. A Starlink service plan and installation are separate costs.</p>
-              <a href={STARLINK_RETAILER_DIRECTORY} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex items-center gap-1 font-semibold text-mercury hover:underline">Verify Mercury on Starlink&apos;s retailer list <ArrowRight size={15} /></a>
+              <a href={STARLINK_RETAILER_DIRECTORY} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[#167348] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#0f5f39] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#167348]">Verify Mercury on Starlink&apos;s retailer list <ArrowRight size={16} /></a>
             </div>
           </div>
         </section>
