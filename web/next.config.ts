@@ -49,6 +49,12 @@ const nextConfig: NextConfig = {
   // These map the old category / shop / info URLs to the new structure.
   async redirects() {
     return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "mercurycomputerslimited.com" }],
+        destination: "https://www.mercurycomputerslimited.com/:path*",
+        permanent: true,
+      },
       // Top-level category mappings
       { source: "/product-category/computers-laptops", destination: "/category/computers", permanent: true },
       { source: "/product-category/computers-laptops/:path*", destination: "/category/computers", permanent: true },

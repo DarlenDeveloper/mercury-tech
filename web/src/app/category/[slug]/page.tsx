@@ -11,7 +11,7 @@ import { getProductsFromFirestore } from "@/lib/getProducts";
 export const revalidate = 300;
 
 const SITE_NAME = "Computer Shop, Kampala Uganda";
-const SITE_URL = "https://mercurycomputerslimited.com";
+const SITE_URL = "https://www.mercurycomputerslimited.com";
 
 export async function generateMetadata({
   params,

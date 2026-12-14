@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { fetchProducts } from "@/lib/firestore";
 import { getCategoriesFromFirestore } from "@/lib/categories";
 
-const SITE_URL = "https://mercurycomputerslimited.com";
+const SITE_URL = "https://www.mercurycomputerslimited.com";
 
 export const revalidate = 3600; // rebuild sitemap hourly
 
@@ -21,7 +21,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly",
       priority: 0.8,
     },
-    { url: `${SITE_URL}/starlink-uganda`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/starlink-uganda`, lastModified: new Date("2026-12-14T00:00:00+03:00"), changeFrequency: "weekly", priority: 0.9 },
   ];
 
   // Category + subcategory pages

@@ -12,7 +12,7 @@ const poppins = Poppins({
   weight: ["400", "500", "600", "700", "800"],
 });
 
-const SITE_URL = "https://mercurycomputerslimited.com";
+const SITE_URL = "https://www.mercurycomputerslimited.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

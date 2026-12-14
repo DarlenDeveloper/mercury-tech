@@ -57,7 +57,7 @@ export default function ProductInfo({
 
   // Direct WhatsApp chat with an autofilled message containing product details.
   const WHATSAPP_NUMBER = "256704823800";
-  const productUrl = `https://mercurycomputerslimited.com/product/${product.id}`;
+  const productUrl = `https://www.mercurycomputerslimited.com/product/${product.id}`;
   const whatsappMessage =
     `Hello Mercury Computers 👋\n\n` +
     `I'm interested in this product:\n` +

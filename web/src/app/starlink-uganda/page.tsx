@@ -12,27 +12,42 @@ import { getReviews, summarize } from "@/lib/reviews";
 
 export const revalidate = 300;
 
-const SITE_URL = "https://mercurycomputerslimited.com";
+const SITE_URL = "https://www.mercurycomputerslimited.com";
 const PRODUCT_ID =
   "starlink-mini-portable-satellite-internet-kit-wi-fi-5-300-mbps-dual-band-router-ip67";
 const PRODUCT_URL = `/product/${PRODUCT_ID}`;
+const STARLINK_RETAILER_DIRECTORY =
+  "https://starlink.com/ug/support/article/8a90222d-7c32-edd7-51f6-f696ece07105";
+const PAGE_TITLE = "Buy Starlink Mini in Uganda | Mercury Computers";
+const PAGE_DESCRIPTION =
+  "Buy a Starlink Mini kit in Uganda from Mercury Computers Limited, listed by Starlink as an authorized retailer. Check the current kit price and stock, shop online or visit our Kampala store.";
 
 export const metadata: Metadata = {
-  title: "Starlink Mini in Uganda | Buy Your Kit from Mercury Computers",
-  description:
-    "Explore the Starlink Mini satellite internet kit at Mercury Computers in Kampala. See the current kit price, learn how activation works, and shop online in Uganda.",
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/starlink-uganda` },
   openGraph: {
-    title: "Starlink Mini in Uganda | Mercury Computers",
-    description:
-      "Portable satellite internet starts with the right kit. Explore Starlink Mini at Mercury Computers in Kampala.",
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     url: `${SITE_URL}/starlink-uganda`,
     type: "website",
+    locale: "en_UG",
     images: [{ url: `${SITE_URL}/starlink-uganda-hero.png`, alt: "Home with a rooftop satellite dish in Uganda" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    images: [`${SITE_URL}/starlink-uganda-hero.png`],
   },
 };
 
 const questions = [
+  {
+    question: "Where can I buy Starlink in Uganda?",
+    answer:
+      "You can buy the Starlink Mini kit from Mercury Computers Limited, an authorized Starlink retailer in Uganda. Order on Mercury's website or ask about availability at our store on Plot 91, Kira Road, Kamwokya, Kampala.",
+  },
   {
     question: "Is Starlink available in Uganda?",
     answer:
@@ -42,6 +57,11 @@ const questions = [
     question: "Does the kit price include a monthly internet plan?",
     answer:
       "No. The kit is the hardware. A separate Starlink service plan is needed to get online, and Starlink sets the plan prices and terms.",
+  },
+  {
+    question: "Is installation included in the kit price?",
+    answer:
+      "No. Installation costs are separate from the Starlink Mini kit price. Ask Mercury Computers for an installation quote if you need help setting up your kit.",
   },
   {
     question: "Can I use Starlink Mini while travelling?",
@@ -92,10 +112,20 @@ export default async function StarlinkUgandaPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Starlink Mini in Uganda | Mercury Computers",
+    "@id": `${SITE_URL}/starlink-uganda#webpage`,
+    name: PAGE_TITLE,
     url: `${SITE_URL}/starlink-uganda`,
-    description: metadata.description,
-    about: { "@type": "Product", name: "Starlink Mini Kit", url: `${SITE_URL}${PRODUCT_URL}` },
+    description: PAGE_DESCRIPTION,
+    inLanguage: "en-UG",
+    about: { "@type": "Product", name: "Starlink Mini Kit", url: `${SITE_URL}${PRODUCT_URL}`, brand: { "@type": "Brand", name: "Starlink" } },
+    publisher: { "@type": "Store", name: "Mercury Computers Limited", url: SITE_URL },
+    breadcrumb: {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Starlink Mini in Uganda", item: `${SITE_URL}/starlink-uganda` },
+      ],
+    },
     mainEntity: {
       "@type": "FAQPage",
       mainEntity: questions.map(({ question, answer }) => ({
@@ -126,18 +156,17 @@ export default async function StarlinkUgandaPage() {
           <div className="mx-auto flex min-h-[680px] max-w-6xl flex-col px-4 pb-14 pt-6 lg:min-h-[760px] lg:px-6 lg:pb-20 lg:pt-8">
             <div className="mt-auto max-w-[850px] pt-24">
               <p className="mb-5 text-xs font-bold uppercase tracking-[0.15em] text-white/85">
-                Starlink Mini in Uganda · Mercury Computers
+                Authorized Starlink retailer in Uganda · Mercury Computers
               </p>
               <h1
                 className="max-w-[620px] font-bold leading-[1.12] tracking-[-0.025em]"
                 style={{ fontFamily: "Arial, Helvetica, sans-serif", fontSize: "clamp(42px, 3.5vw, 60px)" }}
               >
-                <span className="sm:block">High-speed </span>
-                <span className="sm:block">performance without </span>
-                <span className="sm:block">compromise</span>
+                <span className="sm:block">Buy Starlink Mini </span>
+                <span className="sm:block">in Uganda.</span>
               </h1>
               <p className="mt-6 max-w-2xl text-sm leading-relaxed text-white/90 sm:text-lg">
-                Discover the compact Starlink Mini kit at Mercury. Bring satellite internet to places where getting connected has been a challenge.
+                Shop the compact Starlink Mini kit from Mercury Computers Limited in Kampala. Check today&apos;s kit price and stock, then choose a Starlink service plan for your location.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <Link
@@ -212,6 +241,20 @@ export default async function StarlinkUgandaPage() {
                   <p className="mt-2 text-[13px] leading-6 text-muted">{answer}</p>
                 </div>
               ))}
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="where-to-buy-starlink" className="border-b border-line bg-white">
+          <div className="mx-auto grid max-w-6xl gap-5 px-4 py-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start lg:px-6">
+            <div>
+              <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">Buying Starlink in Uganda</p>
+              <h2 id="where-to-buy-starlink" className="mt-2 max-w-md text-2xl font-extrabold leading-tight tracking-tight text-mercury sm:text-3xl">Where can I buy Starlink in Uganda?</h2>
+            </div>
+            <div className="text-sm leading-7 text-muted">
+              <p>You can buy the Starlink Mini kit from <strong className="font-semibold text-ink">Mercury Computers Limited</strong>. Starlink lists Mercury as an authorized retailer in Uganda. Order the kit online or check availability at our store at <strong className="font-semibold text-ink">Plot 91, Kira Road, Kamwokya, Kampala</strong>.</p>
+              <p className="mt-3">The kit price above comes from our current product listing. A Starlink service plan and installation are separate costs.</p>
+              <a href={STARLINK_RETAILER_DIRECTORY} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex items-center gap-1 font-semibold text-mercury hover:underline">Verify Mercury on Starlink&apos;s retailer list <ArrowRight size={15} /></a>
             </div>
           </div>
         </section>

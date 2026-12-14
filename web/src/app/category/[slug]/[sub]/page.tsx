@@ -12,7 +12,7 @@ import { isLaserPrinterProduct, LASER_PRINTERS_SLUG } from "@/lib/productTaxonom
 export const revalidate = 300;
 
 const SITE_NAME = "Computer Shop, Kampala Uganda";
-const SITE_URL = "https://mercurycomputerslimited.com";
+const SITE_URL = "https://www.mercurycomputerslimited.com";
 
 export async function generateMetadata({
   params,

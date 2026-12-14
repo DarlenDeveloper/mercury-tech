@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-const SITE_URL = "https://mercurycomputerslimited.com";
+const SITE_URL = "https://www.mercurycomputerslimited.com";
 const TRACKING_URL = `${SITE_URL}/repair-status`;
 const title = "Track Your Computer Repair | Mercury Computers Uganda";
 const description =
