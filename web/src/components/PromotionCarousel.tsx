@@ -19,6 +19,7 @@ export default function PromotionCarousel({ starlinkWhatsAppNumber }: { starlink
       name: "Starlink high-speed internet",
       src: "/starlink-high-speed-internet.jpeg",
       alt: "Starlink by Mercury Computers: reliable, high-speed internet from space. Get online in minutes. Download the Starlink app, activate your kit. No contracts, cancel anytime.",
+      href: "/starlink-uganda",
       number: starlinkWhatsAppNumber,
       message: "Hi Mercury, I'm interested in Starlink high-speed internet. Please share kit pricing and availability.",
     },
@@ -44,10 +45,10 @@ export default function PromotionCarousel({ starlinkWhatsAppNumber }: { starlink
         {slides.map((slide, index) => (
           <div key={slide.src} hidden={active !== index} role="group" aria-roledescription="slide" aria-label={`${index + 1} of ${slides.length}: ${slide.name}`}>
             <a
-              href={`https://wa.me/${slide.number}?text=${encodeURIComponent(slide.message)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`${slide.name}: enquire on WhatsApp (opens in a new tab)`}
+              href={"href" in slide ? slide.href : `https://wa.me/${slide.number}?text=${encodeURIComponent(slide.message)}`}
+              target={"href" in slide ? undefined : "_blank"}
+              rel={"href" in slide ? undefined : "noopener noreferrer"}
+              aria-label={"href" in slide ? `${slide.name}: explore at Mercury` : `${slide.name}: enquire on WhatsApp (opens in a new tab)`}
               className="absolute inset-0 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-mercury"
             >
               <Image src={slide.src} alt={slide.alt} fill sizes="(min-width: 1024px) calc(100vw - 48px), calc(100vw - 32px)" className="object-contain" />

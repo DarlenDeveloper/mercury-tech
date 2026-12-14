@@ -186,8 +186,9 @@ export default function ProductInfo({
             productId={product.id}
             name={product.name}
             category={product.category}
-            priceUsd={product.price / 3780}
+            priceUsd={product.priceUsd ?? product.price / 3780}
             image={product.image}
+            quantity={qty}
           />
         )}
         <RequestQuoteButton

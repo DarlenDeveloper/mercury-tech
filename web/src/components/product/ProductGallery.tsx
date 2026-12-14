@@ -6,9 +6,11 @@ import Image from "next/image";
 export default function ProductGallery({
   images,
   alt,
+  compact = false,
 }: {
   images: string[];
   alt: string;
+  compact?: boolean;
 }) {
   const [active, setActive] = useState(0);
   const shots = images.length > 0 ? images : ["/mercury-logo.png"];
@@ -40,7 +42,7 @@ export default function ProductGallery({
   };
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className={`flex flex-col ${compact ? "gap-3" : "gap-4"}`}>
       {/* Main image with swipe + arrows */}
       <div
         className="relative aspect-square w-full overflow-hidden rounded-2xl border border-line bg-white"
@@ -54,7 +56,7 @@ export default function ProductGallery({
           fill
           priority
           sizes="(max-width: 1024px) 100vw, 420px"
-          className="object-contain p-4"
+          className={`object-contain ${compact ? "p-3" : "p-4"}`}
         />
 
         {/* Dots indicator (only show if multiple images) */}
@@ -74,14 +76,14 @@ export default function ProductGallery({
 
       {/* Thumbnails */}
       {shots.length > 1 && (
-        <div className="flex gap-2.5 overflow-x-auto">
+        <div className={`flex overflow-x-auto ${compact ? "gap-2" : "gap-2.5"}`}>
           {shots.map((src, i) => (
             <button
               key={`${src}-${i}`}
               type="button"
               aria-label={`View image ${i + 1}`}
               onClick={() => setActive(i)}
-              className={`relative aspect-square w-16 shrink-0 overflow-hidden rounded-xl border bg-white transition ${
+              className={`relative aspect-square shrink-0 overflow-hidden rounded-xl border bg-white transition ${compact ? "w-12 sm:w-14" : "w-16"} ${
                 i === active
                   ? "border-mercury ring-2 ring-mercury/30"
                   : "border-line hover:border-mercury/50"
@@ -91,7 +93,7 @@ export default function ProductGallery({
                 src={src}
                 alt={`${alt} thumbnail ${i + 1}`}
                 fill
-                sizes="64px"
+                sizes={compact ? "56px" : "64px"}
                 className="object-contain p-1.5"
               />
             </button>

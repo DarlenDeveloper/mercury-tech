@@ -36,6 +36,7 @@ export const getFlashSaleProducts = cache(
           return {
             ...base,
             price: salePrice,
+            priceUsd: salePrice < base.price ? entry.salePriceUsd : fp.priceUsd,
             oldPrice: salePrice < base.price ? base.price : undefined,
           };
         })
@@ -56,6 +57,7 @@ function mapProduct(p: FirestoreProduct, rate: number): Product {
     categoryId: p.categoryId,
     subcategorySlugs: p.subcategorySlugs,
     price: Math.round(p.priceUsd * rate),
+    priceUsd: p.priceUsd,
     oldPrice: undefined,
     rating: 4.5,
     reviews: "0 Reviews",
@@ -109,6 +111,7 @@ export const getProductsFromFirestore = cache(async (): Promise<Product[]> => {
     categoryId: p.categoryId,
     subcategorySlugs: p.subcategorySlugs,
     price: Math.round(p.priceUsd * rate),
+    priceUsd: p.priceUsd,
     oldPrice: undefined,
     rating: 4.5,
     reviews: "0 Reviews",

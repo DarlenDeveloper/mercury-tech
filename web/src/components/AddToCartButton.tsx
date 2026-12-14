@@ -11,6 +11,7 @@ type Props = {
   category: string;
   priceUsd: number;
   image?: string;
+  quantity?: number;
 };
 
 export default function AddToCartButton({
@@ -19,6 +20,7 @@ export default function AddToCartButton({
   category,
   priceUsd,
   image,
+  quantity = 1,
 }: Props) {
   const { user } = useAuth();
   const [added, setAdded] = useState(false);
@@ -37,7 +39,7 @@ export default function AddToCartButton({
         name,
         category,
         priceUsd,
-        qty: 1,
+        qty: quantity,
         image,
       });
       setAdded(true);

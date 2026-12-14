@@ -19,6 +19,8 @@ export type Product = {
   /** Every subcategory page this product should appear on. */
   subcategorySlugs?: string[];
   price: number; // Ugandan Shillings
+  /** Original catalog price in USD, when loaded from the product record. */
+  priceUsd?: number;
   oldPrice?: number;
   rating: number;
   reviews: string;

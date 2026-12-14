@@ -9,6 +9,11 @@ const db = getFirestore();
 
 // AI shopping & customer-service assistant (Gemini-backed callable function).
 export { aiAgent } from "./ai-agent.js";
+export {
+  submitStarlinkInquiry,
+  onStarlinkInquiryCreatedWhatsApp,
+  onStarlinkOrderCreatedWhatsApp,
+} from "./starlink-inquiries.js";
 
 // Admin-only AI writing assistant for catalog descriptions.
 export { enhanceProductDescription } from "./product-description.js";
