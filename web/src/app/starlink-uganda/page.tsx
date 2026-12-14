@@ -18,6 +18,8 @@ const PRODUCT_ID =
 const PRODUCT_URL = `/product/${PRODUCT_ID}`;
 const STARLINK_RETAILER_DIRECTORY =
   "https://starlink.com/ug/support/article/8a90222d-7c32-edd7-51f6-f696ece07105";
+const STARLINK_RESELLER_EXPLANATION =
+  "https://starlink.com/ug/support/article/9b7746f8-e2ee-0fd4-7ffb-3bbe0ab35cbc";
 const PAGE_TITLE = "Buy Starlink Mini in Uganda | Mercury Computers";
 const PAGE_DESCRIPTION =
   "Buy a Starlink Mini kit in Uganda from Mercury Computers Limited, listed by Starlink as an authorized retailer. Check the current kit price and stock, shop online or visit our Kampala store.";
@@ -42,11 +44,17 @@ export const metadata: Metadata = {
   },
 };
 
-const questions = [
+const questions: Array<{ question: string; answer: string; sourceUrl?: string }> = [
   {
     question: "Where can I buy Starlink in Uganda?",
     answer:
       "You can buy the Starlink Mini kit from Mercury Computers Limited, an authorized Starlink retailer in Uganda. Order on Mercury's website or ask about availability at our store on Plot 91, Kira Road, Kamwokya, Kampala.",
+  },
+  {
+    question: "Is Mercury a Starlink reseller or retailer in Uganda?",
+    answer:
+      "Starlink lists Mercury Computers Limited as an authorized retailer in Uganda. Mercury sells the Starlink Mini kit. Starlink uses 'authorized reseller' for partners that bundle hardware and service and manage the customer's Starlink account and billing. If you need a kit, you can buy it from Mercury and choose a separate Starlink service plan.",
+    sourceUrl: STARLINK_RESELLER_EXPLANATION,
   },
   {
     question: "Is Starlink available in Uganda?",
@@ -235,10 +243,11 @@ export default async function StarlinkUgandaPage() {
             <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">Good to know</p>
             <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-mercury sm:text-4xl">Starlink questions, answered.</h2>
             <div className="mt-10 grid gap-4 lg:grid-cols-2">
-              {questions.map(({ question, answer }) => (
+              {questions.map(({ question, answer, sourceUrl }) => (
                 <div key={question} className="rounded-2xl bg-white p-7 shadow-sm sm:p-8">
                   <h3 className="text-[17px] font-semibold text-ink">{question}</h3>
                   <p className="mt-2 text-[13px] leading-6 text-muted">{answer}</p>
+                  {sourceUrl && <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex text-xs font-semibold text-mercury hover:underline">See Starlink&apos;s reseller definition</a>}
                 </div>
               ))}
             </div>
