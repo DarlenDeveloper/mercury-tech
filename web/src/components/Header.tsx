@@ -153,7 +153,7 @@ export default function Header({ productId }: { productId?: string }) {
           <div className="hidden shrink-0 items-center gap-3 lg:flex">
             <Link
               href="/starlink-uganda"
-              className="rounded-full px-3 py-2.5 text-[13px] font-semibold text-ink transition hover:bg-surface-soft"
+              className="rounded-full px-3 py-2.5 text-[13px] font-semibold text-red-600 transition hover:bg-red-50 hover:text-red-700"
             >
               Starlink
             </Link>
@@ -345,7 +345,7 @@ export default function Header({ productId }: { productId?: string }) {
           <nav className="border-t border-line bg-white px-4 py-4 md:hidden">
             <ul className="flex flex-col gap-1">
               <MobileNavLink href="/">Home</MobileNavLink>
-              <MobileNavLink href="/starlink-uganda">Buy Starlink in Uganda</MobileNavLink>
+              <MobileNavLink href="/starlink-uganda" highlight>Buy Starlink in Uganda</MobileNavLink>
               <MobileNavLink href="/repairs">Repairs &amp; Services</MobileNavLink>
               <MobileNavLink href="/repair-status">Track Repair</MobileNavLink>
               <MobileNavLink href="/cart">Cart</MobileNavLink>
@@ -525,12 +525,12 @@ export default function Header({ productId }: { productId?: string }) {
   );
 }
 
-function MobileNavLink({ href, children }: { href: string; children: React.ReactNode }) {
+function MobileNavLink({ href, children, highlight = false }: { href: string; children: React.ReactNode; highlight?: boolean }) {
   return (
     <li>
       <Link
         href={href}
-        className="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-surface-soft"
+        className={`block rounded-lg px-3 py-2.5 text-sm font-medium transition ${highlight ? "text-red-600 hover:bg-red-50 hover:text-red-700" : "text-ink hover:bg-surface-soft"}`}
       >
         {children}
       </Link>
