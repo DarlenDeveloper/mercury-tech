@@ -153,7 +153,7 @@ export default function Header({ productId }: { productId?: string }) {
           <div className="hidden shrink-0 items-center gap-3 lg:flex">
             <Link
               href="/starlink-uganda"
-              className="rounded-full px-3 py-2.5 text-[13px] font-semibold text-red-600 transition hover:bg-red-50 hover:text-red-700"
+              className="rounded-full bg-red-600 px-4 py-2.5 text-[13px] font-semibold text-white transition hover:bg-red-700"
             >
               Starlink
             </Link>
@@ -530,7 +530,9 @@ function MobileNavLink({ href, children, highlight = false }: { href: string; ch
     <li>
       <Link
         href={href}
-        className={`block rounded-lg px-3 py-2.5 text-sm font-medium transition ${highlight ? "text-red-600 hover:bg-red-50 hover:text-red-700" : "text-ink hover:bg-surface-soft"}`}
+        className={highlight
+          ? "block rounded-full bg-red-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-red-700"
+          : "block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-surface-soft"}
       >
         {children}
       </Link>
