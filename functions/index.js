@@ -13,6 +13,7 @@ export {
   submitStarlinkInquiry,
   onStarlinkInquiryCreatedWhatsApp,
   onStarlinkOrderCreatedWhatsApp,
+  onStarlinkQuotationCreatedWhatsApp,
 } from "./starlink-inquiries.js";
 
 // Admin-only AI writing assistant for catalog descriptions.
