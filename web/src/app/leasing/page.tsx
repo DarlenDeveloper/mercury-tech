@@ -135,7 +135,7 @@ export default async function LeasingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Header />
       <main className="flex-1 bg-white">
-        <section className="relative isolate min-h-[680px] overflow-hidden bg-[#102344] text-white lg:min-h-[760px]">
+        <section className="relative isolate min-h-[calc(100svh-6rem)] overflow-hidden bg-[#102344] text-white">
           <Image
             src="/leasing-hero.png"
             alt="Multifunction printer in a modern office"
@@ -147,7 +147,7 @@ export default async function LeasingPage() {
           <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#091324]/90 via-[#091324]/68 to-[#091324]/10 lg:from-[#091324]/70 lg:via-[#091324]/25 lg:to-transparent" />
           <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#091324]/50 via-transparent to-[#091324]/10" />
 
-          <div className="mx-auto flex min-h-[680px] max-w-6xl flex-col px-4 pb-14 pt-6 lg:min-h-[760px] lg:px-6 lg:pb-20 lg:pt-8">
+          <div className="mx-auto flex min-h-[calc(100svh-6rem)] max-w-6xl flex-col px-4 pb-10 pt-6 lg:px-6 lg:pb-14 lg:pt-8">
             <div className="mt-auto max-w-[850px] pt-24">
               <p className="mb-5 text-xs font-bold uppercase tracking-[0.15em] text-white/85">
                 Printer leasing in Uganda · Mercury Computers
@@ -169,7 +169,7 @@ export default async function LeasingPage() {
                 <LeasingInquiryButton className="inline-flex min-h-12 items-center gap-2 rounded-full border border-white/60 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" />
               </div>
             </div>
-            <a href="#why-lease" className="mt-14 inline-flex w-fit items-center gap-2 text-sm font-medium text-white/85 hover:text-white">
+            <a href="#why-lease" className="mt-8 inline-flex w-fit items-center gap-2 text-sm font-medium text-white/85 hover:text-white lg:mt-12">
               Explore more <ArrowDown size={16} color="currentColor" aria-hidden="true" />
             </a>
           </div>
