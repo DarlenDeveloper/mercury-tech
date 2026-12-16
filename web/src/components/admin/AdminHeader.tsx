@@ -41,6 +41,7 @@ const SEARCH_ITEMS: SearchItem[] = [
   { label: "My Assignments", href: "/u/assignments", icon: <ClipboardList size={16} />, category: "Pages" },
   { label: "Customer Reminders", href: "/u/reminders", icon: <Mail size={16} />, category: "Pages" },
   { label: "Website", href: "/u/website", icon: <Sparkles size={16} />, category: "Pages" },
+  { label: "Leasing", href: "/u/leasing", icon: <Package size={16} />, category: "Pages" },
   { label: "Customer Care", href: "/u/customer-care", icon: <Sparkles size={16} />, category: "Pages" },
   { label: "AI", href: "/u/ai", icon: <Sparkles size={16} />, category: "Pages" },
 ];

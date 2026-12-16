@@ -58,6 +58,7 @@ const PAGE_LABELS: Record<string, string> = {
   "user-tracking": "User Tracking",
   finance: "Financial Reports",
   website: "Website",
+  leasing: "Leasing",
   users: "Users & Roles",
   notifications: "Notifications",
   "audit-logs": "Audit Logs",

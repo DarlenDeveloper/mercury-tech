@@ -15,6 +15,11 @@ export {
   onStarlinkOrderCreatedWhatsApp,
   onStarlinkQuotationCreatedWhatsApp,
 } from "./starlink-inquiries.js";
+export {
+  saveLeasingProducts,
+  submitLeasingInquiry,
+  onLeasingInquiryCreatedWhatsApp,
+} from "./leasing.js";
 
 // Admin-only AI writing assistant for catalog descriptions.
 export { enhanceProductDescription } from "./product-description.js";

@@ -346,6 +346,7 @@ export default function Header({ productId }: { productId?: string }) {
             <ul className="flex flex-col gap-1">
               <MobileNavLink href="/">Home</MobileNavLink>
               <MobileNavLink href="/starlink-uganda" highlight>Buy Starlink in Uganda</MobileNavLink>
+              <MobileNavLink href="/leasing">Printer Leasing</MobileNavLink>
               <MobileNavLink href="/repairs">Repairs &amp; Services</MobileNavLink>
               <MobileNavLink href="/repair-status">Track Repair</MobileNavLink>
               <MobileNavLink href="/cart">Cart</MobileNavLink>

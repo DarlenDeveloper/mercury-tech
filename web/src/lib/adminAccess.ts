@@ -18,7 +18,7 @@
  * Page slugs match sidebar hrefs without /u/ prefix:
  *   "analytics", "orders", "products", "categories", "customers",
  *   "repairs", "assignments", "reminders",
- *   "payments", "user-tracking", "finance", "website", "users",
+ *   "payments", "user-tracking", "finance", "website", "leasing", "users",
  *   "notifications", "audit-logs", "settings", "help"
  *
  * Entries created before dashboard access was introduced default to both
@@ -54,6 +54,7 @@ export const ALL_PAGES = [
   "user-tracking",
   "finance",
   "website",
+  "leasing",
   "quotations",
   "customer-care",
   "ai",

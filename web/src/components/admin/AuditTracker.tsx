@@ -47,6 +47,7 @@ function getPageName(path: string): string {
     "/u/user-tracking": "User Tracking",
     "/u/finance": "Financial Reports",
     "/u/website": "Website",
+    "/u/leasing": "Leasing",
     "/u/customer-care": "Customer Care",
     "/u/ai": "AI",
     "/u/users": "Users & Roles",

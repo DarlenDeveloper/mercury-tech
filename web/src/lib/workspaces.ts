@@ -12,6 +12,7 @@ export const SALES_ONLY_PAGES = [
   "products",
   "categories",
   "website",
+  "leasing",
   "user-tracking",
   "finance",
   "ai",

@@ -6,7 +6,7 @@ export const STAFF_ROLES = ["Sales", "Technician", "Support", "Developer"];
 export const SHARED_PAGES = ["customers", "customer-care", "quotations", "payments", "users"];
 export const SALES_PAGES = [
   ...SHARED_PAGES,
-  "analytics", "orders", "products", "categories", "website", "user-tracking",
+  "analytics", "orders", "products", "categories", "website", "leasing", "user-tracking",
   "finance", "ai", "notifications", "audit-logs", "settings", "api-keys", "help",
 ];
 export const WORKSHOP_PAGES = [...SHARED_PAGES, "repairs", "assignments", "technicians", "reminders"];

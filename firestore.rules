@@ -29,10 +29,16 @@ service cloud.firestore {
       allow write: if false;
     }
 
+    // Leasing product selection is updated by an admin-gated callable.
+    match /config/leasing {
+      allow read: if true;
+      allow write: if false;
+    }
+
     // Public storefront configuration (e.g. USD rate and homepage content).
     match /config/{docId} {
       allow read: if docId != 'admins';
-      allow write: if request.auth != null && docId != 'admins';
+      allow write: if request.auth != null && docId != 'admins' && docId != 'leasing';
     }
 
     // Per-user data: a signed-in user can touch their own document tree.
@@ -65,6 +71,16 @@ service cloud.firestore {
       allow read, write: if false;
     }
     match /starlink_whatsapp_notifications/{notificationId} {
+      allow read, write: if false;
+    }
+
+    match /leasing_inquiries/{inquiryId} {
+      allow read, write: if false;
+    }
+    match /leasing_inquiry_throttles/{throttleId} {
+      allow read, write: if false;
+    }
+    match /leasing_whatsapp_notifications/{notificationId} {
       allow read, write: if false;
     }
 

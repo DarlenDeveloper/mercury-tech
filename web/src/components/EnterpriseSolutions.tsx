@@ -47,9 +47,9 @@ const SOLUTIONS = [
   },
   {
     title: "Leasing",
-    description: "Equip your workforce with current technology through flexible leasing arrangements.",
+    description: "Lease printers and ICT equipment with terms shaped around your organisation.",
     icon: MoneyRecive,
-    href: "mailto:corporate@mercurycomputerslimited.com?subject=Technology%20Leasing",
+    href: "/leasing",
     tone: "blue",
   },
 ] as const;

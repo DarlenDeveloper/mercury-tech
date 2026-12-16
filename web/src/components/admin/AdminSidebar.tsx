@@ -52,6 +52,7 @@ const GROUPS: Group[] = [
       { label: "Products", icon: Package, href: "/u/products", slug: "products" },
       { label: "Categories", icon: LayoutGrid, href: "/u/categories", slug: "categories" },
       { label: "Website", icon: Megaphone, href: "/u/website", slug: "website" },
+      { label: "Leasing", icon: Package, href: "/u/leasing", slug: "leasing" },
       { label: "Customers", icon: Users, href: "/u/customers", slug: "customers" },
       { label: "Repairs & Services", icon: Wrench, href: "/u/repairs", slug: "repairs" },
     ],

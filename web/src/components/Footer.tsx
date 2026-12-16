@@ -4,6 +4,7 @@ const COLUMNS = [
     links: [
       { label: "Blog", href: "#" },
       { label: "Buy Starlink in Uganda", href: "/starlink-uganda" },
+      { label: "Printer Leasing", href: "/leasing" },
       { label: "Meet The Team", href: "#" },
       { label: "Contact Us", href: "mailto:corporate@mercurycomputerslimited.com" },
     ],
