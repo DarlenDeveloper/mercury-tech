@@ -26,13 +26,13 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     type: "website",
     locale: "en_UG",
-    images: [{ url: `${SITE_URL}/leasing-hero.png`, alt: "Multifunction office printer in a modern workplace" }],
+    images: [{ url: `${SITE_URL}/leasing-buy-or-lease.png`, alt: "A hand holding a wooden cube marked Buy and Lease" }],
   },
   twitter: {
     card: "summary_large_image",
     title: PAGE_TITLE,
     description: PAGE_DESCRIPTION,
-    images: [`${SITE_URL}/leasing-hero.png`],
+    images: [`${SITE_URL}/leasing-buy-or-lease.png`],
   },
 };
 
@@ -136,14 +136,16 @@ export default async function LeasingPage() {
       <Header />
       <main className="flex-1 bg-white">
         <section className="relative isolate min-h-[calc(100svh-6rem)] overflow-hidden bg-[#102344] text-white">
-          <Image
-            src="/leasing-hero.png"
-            alt="Multifunction printer in a modern office"
-            fill
-            priority
-            sizes="100vw"
-            className="-z-20 object-cover object-[66%_center] lg:object-center"
-          />
+          <div className="absolute inset-0 -z-20 lg:left-[45%]">
+            <Image
+              src="/leasing-buy-or-lease.png"
+              alt="A hand holding a wooden cube marked Buy and Lease"
+              fill
+              priority
+              sizes="(max-width: 1023px) 100vw, 55vw"
+              className="object-cover object-center"
+            />
+          </div>
           <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#091324]/90 via-[#091324]/68 to-[#091324]/10 lg:from-[#091324]/70 lg:via-[#091324]/25 lg:to-transparent" />
           <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#091324]/50 via-transparent to-[#091324]/10" />
 
@@ -268,24 +270,15 @@ export default async function LeasingPage() {
           </div>
         </section>
 
-        <section className="bg-mercury text-white">
-          <div className="mx-auto grid max-w-6xl lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)]">
-            <div className="min-w-0 px-4 py-14 lg:px-6 lg:py-20">
+        <section className="bg-mercury px-4 py-16 text-white lg:px-6 lg:py-20">
+          <div className="mx-auto flex max-w-6xl flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+            <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/75">Mercury Computers Limited · Kampala</p>
               <h2 className="mt-2 max-w-2xl text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">Let&apos;s find the right lease for your team.</h2>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <a href={EMAIL_URL} className="inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-mercury hover:bg-sky">Email us <ArrowRight size={18} color="currentColor" aria-hidden="true" /></a>
-                <LeasingInquiryButton className="inline-flex min-h-12 items-center rounded-full border border-white/60 px-6 py-3 text-sm font-semibold hover:bg-white/10" />
-              </div>
             </div>
-            <div className="relative min-h-64 overflow-hidden sm:min-h-80 lg:min-h-full">
-              <Image
-                src="/leasing-buy-or-lease.png"
-                alt="A hand holding a wooden cube marked Buy and Lease"
-                fill
-                sizes="(max-width: 1023px) 100vw, 45vw"
-                className="object-cover object-center"
-              />
+            <div className="flex flex-wrap gap-3">
+              <a href={EMAIL_URL} className="inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-mercury hover:bg-sky">Email us <ArrowRight size={18} color="currentColor" aria-hidden="true" /></a>
+              <LeasingInquiryButton className="inline-flex min-h-12 items-center rounded-full border border-white/60 px-6 py-3 text-sm font-semibold hover:bg-white/10" />
             </div>
           </div>
         </section>
