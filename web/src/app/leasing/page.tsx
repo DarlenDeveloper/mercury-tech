@@ -268,15 +268,24 @@ export default async function LeasingPage() {
           </div>
         </section>
 
-        <section className="bg-mercury px-4 py-16 text-white lg:px-6 lg:py-20">
-          <div className="mx-auto flex max-w-6xl flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-            <div>
+        <section className="bg-mercury text-white">
+          <div className="mx-auto grid max-w-6xl lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)]">
+            <div className="min-w-0 px-4 py-14 lg:px-6 lg:py-20">
               <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/75">Mercury Computers Limited · Kampala</p>
               <h2 className="mt-2 max-w-2xl text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">Let&apos;s find the right lease for your team.</h2>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href={EMAIL_URL} className="inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-mercury hover:bg-sky">Email us <ArrowRight size={18} color="currentColor" aria-hidden="true" /></a>
+                <LeasingInquiryButton className="inline-flex min-h-12 items-center rounded-full border border-white/60 px-6 py-3 text-sm font-semibold hover:bg-white/10" />
+              </div>
             </div>
-            <div className="flex flex-wrap gap-3">
-              <a href={EMAIL_URL} className="inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-mercury hover:bg-sky">Email us <ArrowRight size={18} color="currentColor" aria-hidden="true" /></a>
-              <LeasingInquiryButton className="inline-flex min-h-12 items-center rounded-full border border-white/60 px-6 py-3 text-sm font-semibold hover:bg-white/10" />
+            <div className="relative min-h-64 overflow-hidden sm:min-h-80 lg:min-h-full">
+              <Image
+                src="/leasing-buy-or-lease.png"
+                alt="A hand holding a wooden cube marked Buy and Lease"
+                fill
+                sizes="(max-width: 1023px) 100vw, 45vw"
+                className="object-cover object-center"
+              />
             </div>
           </div>
         </section>
