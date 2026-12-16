@@ -135,19 +135,20 @@ export default async function LeasingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Header />
       <main className="flex-1 bg-white">
-        <section className="relative isolate min-h-[calc(100svh-6rem)] overflow-hidden bg-[#102344] text-white">
-          <div className="absolute inset-0 -z-20 lg:left-[45%]">
+        <section className="relative isolate min-h-[calc(100svh-6rem)] overflow-hidden bg-[#07111e] text-white">
+          <div className="absolute inset-0 -z-20">
             <Image
               src="/leasing-buy-or-lease.png"
               alt="A hand holding a wooden cube marked Buy and Lease"
               fill
               priority
-              sizes="(max-width: 1023px) 100vw, 55vw"
-              className="object-cover object-center"
+              sizes="100vw"
+              className="object-cover object-center lg:translate-x-[6%] lg:scale-[1.2]"
             />
           </div>
-          <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#091324]/90 via-[#091324]/68 to-[#091324]/10 lg:from-[#091324]/70 lg:via-[#091324]/25 lg:to-transparent" />
-          <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#091324]/50 via-transparent to-[#091324]/10" />
+          <div className="absolute inset-0 -z-10 bg-[#06101b]/55 lg:bg-[#06101b]/30" />
+          <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#06101b]/75 via-[#06101b]/45 to-[#06101b]/15" />
+          <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#06101b]/40 via-transparent to-transparent" />
 
           <div className="mx-auto flex min-h-[calc(100svh-6rem)] max-w-6xl flex-col px-4 pb-10 pt-6 lg:px-6 lg:pb-14 lg:pt-8">
             <div className="mt-auto max-w-[850px] pt-24">
